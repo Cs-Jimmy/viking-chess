@@ -46,5 +46,5 @@ Click a piece, then click its destination. `Esc` pauses, `R` returns to the menu
 Chess piece sprites by [dsphynx](https://dsphynx.itch.io/chess-pieces-16x16).
  
 ---
-Made for our Artificial Intelligence course (CS361), Faculty of Computing and AI, Cairo University.
+Made for our Artificial Intelligence course (CS361), Cairo University.
  
