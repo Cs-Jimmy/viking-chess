@@ -18,7 +18,7 @@ Human vs. computer Hnefatafl on an 11×11 board. The game logic and AI are writt
 │   ├── attacker.png
 │   ├── defender.png
 │   ├── king.png
-│   └── demo.gif
+│   └── viking_chess_demo.gif
 ├── gui.py      
 ├── hnefatafl.pl    
 ├── requirements.txt
